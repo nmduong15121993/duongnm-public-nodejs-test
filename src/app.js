@@ -1,9 +1,10 @@
-const express = require("express");
+const express = require('express');
 const app = express();
 
-app.use("/", (req, res, next) => {
+app.use('/', (req, res, next) => {
   res.send({
-    message: "started",
+    message: 'started',
+    status: 200,
   });
 });
 

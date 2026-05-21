@@ -1,8 +1,8 @@
-require("dotenv").config();
+require('dotenv').config();
 const PORT = process.env.PORT || 3055;
 
-const app = require("./src/app");
-const { printLogCustom } = require("./src/helpers/print-log");
+const { printLogCustom } = require('./src/helpers/print-log');
+const app = require('./src/app');
 
 const server = app.listen(PORT, () => {
   printLogCustom(`SERVER STARTED:`, PORT);
